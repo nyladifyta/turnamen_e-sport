@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jadwal - E-Sport Arena</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="jadwal">
+<header><div class="bar"><a class="logo" href="index.html">E-Sport<span>Arena</span></a>
+<nav aria-label="Menu utama"><ul><li><a href="index.html">Beranda</a></li><li><a href="jadwal.html" class="aktif" aria-current="page">Jadwal</a></li><li><a href="daftar.html">Daftar Tim</a></li><li><a href="peserta.html">Peserta</a></li><li><a href="tiket.html">Tiket</a></li></ul></nav></div></header>
+<main>
+<section><h1>Jadwal Pertandingan</h1>
+<p class="muted">Cari tim atau pilih game untuk menyaring jadwal.</p>
+<div class="filter"><input type="search" id="cari" placeholder="Cari nama tim..." aria-label="Cari tim">
+<select id="filterGame" aria-label="Filter game"><option value="semua">Semua game</option></select></div>
+<p id="jumlah" class="muted"></p><br><div class="grid" id="daftarMatch"></div>
+<p class="kosong" id="kosong" style="display:none">Tidak ada pertandingan yang cocok. Ubah kata kunci atau filter.</p></section>
+</main>
+<footer><p>&copy; 2026 E-Sport Arena. Proyek individu Business Web Application Development.</p></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiket - E-Sport Arena</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="tiket">
+<header><div class="bar"><a class="logo" href="index.html">E-Sport<span>Arena</span></a>
+<nav aria-label="Menu utama"><ul><li><a href="index.html">Beranda</a></li><li><a href="jadwal.html">Jadwal</a></li><li><a href="daftar.html">Daftar Tim</a></li><li><a href="peserta.html">Peserta</a></li><li><a href="tiket.html" class="aktif" aria-current="page">Tiket</a></li></ul></nav></div></header>
+<main>
+<section><h1>Pembelian Tiket</h1><p class="muted">Maksimal 5 tiket per pemesanan.</p><br>
+<div class="notif" id="notif" hidden></div>
+<form id="formTiket" novalidate>
+<div class="field"><label for="match">Pertandingan</label><select id="match" name="match"></select><p class="err"></p></div>
+<div class="field"><label for="nama">Nama pemesan</label><input id="nama" name="nama"><p class="err"></p></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email"><p class="err"></p></div>
+<div class="field"><label for="jumlah">Jumlah tiket</label><input id="jumlah" name="jumlah" type="number" value="1" min="1" max="5"><p class="err"></p></div>
+<div class="field"><label for="metode">Metode pembayaran</label><select id="metode" name="metode"><option value="">-- Pilih bank / e-wallet --</option></select><p class="err"></p></div>
+<div class="card" id="infoBayar" hidden style="margin-bottom:1rem"></div>
+<p>Total bayar: <strong id="total" class="stat" style="font-size:1.4rem">Rp 0</strong></p><br>
+<button class="btn" type="submit">Pesan tiket</button></form></section>
+<section><br><h2>Tiket saya</h2><br><div class="grid" id="tiketSaya"></div></section>
+</main>
+<footer><p>&copy; 2026 E-Sport Arena. Proyek individu Business Web Application Development.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

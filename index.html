@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda - E-Sport Arena</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="beranda">
+<header><div class="bar"><a class="logo" href="index.html">E-Sport<span>Arena</span></a>
+<nav aria-label="Menu utama"><ul><li><a href="index.html" class="aktif" aria-current="page">Beranda</a></li><li><a href="jadwal.html">Jadwal</a></li><li><a href="daftar.html">Daftar Tim</a></li><li><a href="peserta.html">Peserta</a></li><li><a href="tiket.html">Tiket</a></li></ul></nav></div></header>
+<main>
+<section class="hero"><h1>Turnamen E-Sport Nasional 2026</h1>
+<p>Pantau pertandingan, daftarkan timmu, dan beli tiket untuk empat game: Mobile Legends, Free Fire, PUBG Mobile, dan Valorant.</p>
+<a class="btn" href="daftar.html">Daftarkan tim</a> <a class="btn alt" href="jadwal.html">Lihat jadwal</a></section>
+<section aria-label="Statistik"><div class="grid">
+<div class="card"><p class="stat" id="statTim">0</p><p>Tim terdaftar</p></div>
+<div class="card"><p class="stat" id="statMatch">0</p><p>Pertandingan</p></div>
+<div class="card"><p class="stat" id="statHadiah">0</p><p>Total hadiah</p></div></div></section>
+<section><h2>Game yang dipertandingkan</h2><br><div class="grid" id="daftarGame"></div></section>
+<section><h2>Pertandingan unggulan</h2><br><div class="grid" id="matchUnggulan"></div></section>
+</main>
+<footer><p>&copy; 2026 E-Sport Arena. Proyek individu Business Web Application Development.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
